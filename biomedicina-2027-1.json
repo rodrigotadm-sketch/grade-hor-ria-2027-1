@@ -58,11 +58,20 @@
       "parts": [
         {
           "day": "4ª-feira",
-          "start": "13:30",
-          "end": "15:30",
-          "kind": "",
+          "start": "10:30",
+          "end": "12:30",
+          "kind": "P",
           "teacher": "Fernanda Fogagnoli Simas / Katya Naliwaiko / Mariliza Cristine Vieira da Costa",
           "room": ""
+        },
+        {
+          "day": "4ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "T",
+          "teacher": "Fernanda Fogagnoli Simas / Katya Naliwaiko / Mariliza Cristine Vieira da Costa",
+          "room": "",
+          "sharedOffer": "AC/BC"
         }
       ],
       "obs": "",
@@ -91,8 +100,17 @@
         {
           "day": "4ª-feira",
           "start": "13:30",
+          "end": "15:30",
+          "kind": "T",
+          "teacher": "Fernanda Fogagnoli Simas / Katya Naliwaiko",
+          "room": "",
+          "sharedOffer": "AC/BC"
+        },
+        {
+          "day": "4ª-feira",
+          "start": "15:30",
           "end": "17:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Fernanda Fogagnoli Simas / Katya Naliwaiko",
           "room": ""
         }
@@ -1811,5 +1829,5 @@
     "6ª-feira"
   ],
   "title": "BIOMEDICINA 2027-1",
-  "version": "2027-1 · revisão de horários 22/12/2026"
+  "version": "2027-1 · revisão BC079 teoria e prática 22/12/2026"
 }

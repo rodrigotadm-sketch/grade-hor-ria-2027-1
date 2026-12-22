@@ -20,7 +20,7 @@
   const get=x=>DATA.offers.find(o=>id(o)===x);
   const groups=()=>{const m=new Map();DATA.offers.forEach(o=>{const k=o.code+'|'+o.name;if(!m.has(k))m.set(k,[]);m.get(k).push(o)});return m};
 
-  root.innerHTML=`<div class="bio-hero"><small>UFPR · CURSO DE BIOMEDICINA</small><h1>${esc(DATA.title||'BIOMEDICINA 2027-1')}</h1><p>Monte sua grade, selecione as turmas e consulte docentes, horários e ensalamento.</p><p><small>Oferta 2027-1 conforme planilha da Coordenação. Salas a definir; tipos de encontro não discriminados na planilha e docentes informados por turma.</small></p></div>
+  root.innerHTML=`<div class="bio-hero"><small>UFPR · CURSO DE BIOMEDICINA</small><h1>${esc(DATA.title||'BIOMEDICINA 2027-1')}</h1><p>Monte sua grade, selecione as turmas e consulte docentes, horários e ensalamento.</p></div>
   <div class="bio-panel"><div class="bio-controls">
     <label>Período<select id="bio-period"><option value="1º período">1º período</option><option value="3º período">3º período</option><option value="5º período" selected>5º período</option><option value="7º e 8º período">7º e 8º período</option></select></label>
     <label>Nº de optativas<select id="bio-nopt"><option>0</option><option>1</option><option selected>2</option><option>3</option></select></label>
@@ -63,10 +63,10 @@
     const gs=filteredGroups();
     const mand=gs.filter(([k,v])=>v.some(o=>o.type==='Obrigatória'));
 
-    $('bio-mandatory').innerHTML=mand.length?mand.map(([k,os])=>`<div class="bio-course"><div class="bio-head"><b>${esc(os[0].code)} · ${esc(os[0].name)}</b><span class="bio-badge">Obrigatória</span></div><div class="bio-offers">${os.filter(o=>o.type==='Obrigatória').map(o=>`<label class="bio-offer"><input type="radio" name="bm-${esc(os[0].code)}-${esc(os[0].name)}" value="${esc(id(o))}"><b>${esc(o.offer)}</b><span><span class="bio-slots">${o.parts.length?o.parts.map(s=>`<span class="bio-slot">${s.day} ${s.start}–${s.end} ${kindLabel(s.kind)}${s.room?' · '+esc(s.room):''}</span>`).join(''):'<span class="bio-slot">sem horário cadastrado</span>'}</span>${offerMeta(o)}</span></label>`).join('')}</div></div>`).join(''):'<div class="bio-note">Não há disciplinas obrigatórias cadastradas para este período.</div>';
+    $('bio-mandatory').innerHTML=mand.length?mand.map(([k,os])=>`<div class="bio-course"><div class="bio-head"><b>${esc(os[0].code)} · ${esc(os[0].name)}</b><span class="bio-badge">Obrigatória</span></div><div class="bio-offers">${os.filter(o=>o.type==='Obrigatória').map(o=>`<label class="bio-offer"><input type="radio" name="bm-${esc(os[0].code)}-${esc(os[0].name)}" value="${esc(id(o))}"><b>${esc(o.offer)}</b><span><span class="bio-slots">${o.parts.length?o.parts.map(s=>`<span class="bio-slot">${s.day} ${s.start}–${s.end} ${kindLabel(s.kind)}${s.sharedOffer?' · '+esc(s.sharedOffer):''}${s.room?' · '+esc(s.room):''}</span>`).join(''):'<span class="bio-slot">sem horário cadastrado</span>'}</span>${offerMeta(o)}</span></label>`).join('')}</div></div>`).join(''):'<div class="bio-note">Não há disciplinas obrigatórias cadastradas para este período.</div>';
 
     const opt=[...groups().entries()].filter(([k,v])=>v.some(o=>(o.type||'').startsWith('Optativa')));
-    $('bio-optional').innerHTML=opt.map(([k,os])=>`<div class="bio-course"><div class="bio-head"><b>${esc(os[0].code)} · ${esc(os[0].name)}</b><span class="bio-badge opt">Optativa</span></div><div class="bio-offers">${os.filter(o=>(o.type||'').startsWith('Optativa')).map(o=>`<label class="bio-offer"><input class="bio-oc" type="checkbox" value="${esc(id(o))}"><b>${esc(o.offer)}</b><span><span class="bio-slots">${o.parts.map(s=>`<span class="bio-slot opt">${s.day} ${s.start}–${s.end} ${kindLabel(s.kind)}${s.room?' · '+esc(s.room):''}</span>`).join('')}</span>${offerMeta(o)}</span></label>`).join('')}</div></div>`).join('');
+    $('bio-optional').innerHTML=opt.map(([k,os])=>`<div class="bio-course"><div class="bio-head"><b>${esc(os[0].code)} · ${esc(os[0].name)}</b><span class="bio-badge opt">Optativa</span></div><div class="bio-offers">${os.filter(o=>(o.type||'').startsWith('Optativa')).map(o=>`<label class="bio-offer"><input class="bio-oc" type="checkbox" value="${esc(id(o))}"><b>${esc(o.offer)}</b><span><span class="bio-slots">${o.parts.map(s=>`<span class="bio-slot opt">${s.day} ${s.start}–${s.end} ${kindLabel(s.kind)}${s.sharedOffer?' · '+esc(s.sharedOffer):''}${s.room?' · '+esc(s.room):''}</span>`).join('')}</span>${offerMeta(o)}</span></label>`).join('')}</div></div>`).join('');
   }
 
   function mandSelected(){return [...root.querySelectorAll('#bio-mandatory input:checked')].map(x=>get(x.value))}
@@ -124,7 +124,7 @@
       DATA.days.forEach(d=>{
         let c=[];
         arr.forEach(o=>o.parts.filter(p=>p.day===d&&p.start===t[0]&&p.end===t[1]).forEach(p=>c.push([o,p])));
-        h+='<td>'+(c.length?c.map(x=>`<div class="bio-card ${(x[0].type||'').startsWith('Optativa')?'opt':''}"><b>${esc(x[0].code)} · ${esc(x[0].offer)}</b><br>${esc(x[0].name)}<br><small>${kindLabel(x[1].kind)} · ${x[1].teacher.split(' / ').map(n=>esc(n)+lattesFor(x[0],n)).join(' / ')}${x[1].room?' · Sala: '+esc(x[1].room):''}</small></div>`).join(''):'<span class="bio-empty">—</span>')+'</td>'
+        h+='<td>'+(c.length?c.map(x=>`<div class="bio-card ${(x[0].type||'').startsWith('Optativa')?'opt':''}"><b>${esc(x[0].code)} · ${esc(x[1].sharedOffer||x[0].offer)}</b><br>${esc(x[0].name)}<br><small>${kindLabel(x[1].kind)} · ${x[1].teacher.split(' / ').map(n=>esc(n)+lattesFor(x[0],n)).join(' / ')}${x[1].room?' · Sala: '+esc(x[1].room):''}</small></div>`).join(''):'<span class="bio-empty">—</span>')+'</td>'
       });
       h+='</tr>';
     });
