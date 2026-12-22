@@ -1,0 +1,18 @@
+GRADE HORÁRIA BIOMEDICINA 2027-1 — ATUALIZAÇÃO
+Data: 22/12/2026
+
+Base principal: Grade Horária 2027-1.xlsx (58 ofertas; 35 disciplinas).
+Classificação curricular: https://bio.ufpr.br/biomedicina/wp-content/uploads/sites/4/2020/09/Curriculo-Pleno-Biomedicina.pdf
+Conferência de BZ079 e optativas: https://bio.ufpr.br/biomedicina/4631-2/
+Os links Lattes existentes foram mantidos quando correspondentes aos docentes, e complementados pelos links disponíveis na página institucional 2026/1.
+
+- Códigos, nomes das disciplinas, turmas, horários e docentes foram importados exclusivamente da planilha de 2027-1.
+- Encontros consecutivos da mesma turma e dia foram consolidados sem alterar intervalos.
+- Docentes são os informados por turma, não por encontro. Sem sala confirmada: local a definir. A planilha não discrimina teoria/prática por encontro, portanto a distinção foi mantida somente quando a natureza única é identificável pela matriz ou ficha oficial; demais tipos a confirmar.
+- BMED019, BMED020 e BMED021: sem horário semanal na planilha.
+- Em MAC038 há duas turmas identificadas como Bmed- B e Bmed -B, com horários diferentes. Foram mantidas separadamente, tal como na planilha, aguardando confirmação.
+- MAC046: turma BEMD-B mantida como consta na planilha.
+- CQ317: oferta indicada como Para alocação.
+- BQ089 é obrigatória do 1º período conforme matriz curricular.
+- A estrutura e o estilo visual da versão anterior foram preservados, inclusive o arquivo styles.css.
+- A base JSON 2026-2 permanece arquivada no repositório.

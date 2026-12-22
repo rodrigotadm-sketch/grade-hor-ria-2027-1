@@ -1,0 +1,1823 @@
+{
+  "semester": "2027-1",
+  "offers": [
+    {
+      "period": "3º período",
+      "code": "BA072",
+      "name": "Neuroanatomia E Anatomia Seccional",
+      "offer": "A",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "5ª-feira",
+          "start": "07:30",
+          "end": "11:30",
+          "kind": "",
+          "teacher": "Djanira Aparecida Luz Veronez",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Djanira Aparecida Luz Veronez",
+          "lattes": "https://lattes.cnpq.br/9947917203115255"
+        }
+      ]
+    },
+    {
+      "period": "3º período",
+      "code": "BA072",
+      "name": "Neuroanatomia E Anatomia Seccional",
+      "offer": "B",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "5ª-feira",
+          "start": "07:30",
+          "end": "11:30",
+          "kind": "",
+          "teacher": "Djanira Aparecida Luz Veronez",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Djanira Aparecida Luz Veronez",
+          "lattes": "https://lattes.cnpq.br/9947917203115255"
+        }
+      ]
+    },
+    {
+      "period": "1º período",
+      "code": "BC079",
+      "name": "Biologia Celular E Tecidual",
+      "offer": "BC",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "4ª-feira",
+          "start": "10:30",
+          "end": "12:30",
+          "kind": "",
+          "teacher": "Fernanda Fogagnoli Simas / Katya Naliwaiko / Mariliza Cristine Vieira da Costa",
+          "room": ""
+        },
+        {
+          "day": "4ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Fernanda Fogagnoli Simas / Katya Naliwaiko / Mariliza Cristine Vieira da Costa",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Fernanda Fogagnoli Simas",
+          "lattes": "http://lattes.cnpq.br/4651679415363572"
+        },
+        {
+          "name": "Katya Naliwaiko",
+          "lattes": ""
+        },
+        {
+          "name": "Mariliza Cristine Vieira da Costa",
+          "lattes": ""
+        }
+      ]
+    },
+    {
+      "period": "1º período",
+      "code": "BC079",
+      "name": "Biologia Celular E Tecidual",
+      "offer": "AC",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "4ª-feira",
+          "start": "13:30",
+          "end": "17:30",
+          "kind": "",
+          "teacher": "Fernanda Fogagnoli Simas / Katya Naliwaiko",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Fernanda Fogagnoli Simas",
+          "lattes": "http://lattes.cnpq.br/4651679415363572"
+        },
+        {
+          "name": "Katya Naliwaiko",
+          "lattes": ""
+        }
+      ]
+    },
+    {
+      "period": "5º período",
+      "code": "BF118",
+      "name": "Fisiologia Para Biomedicina II",
+      "offer": "A",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "2ª-feira",
+          "start": "07:30",
+          "end": "09:30",
+          "kind": "",
+          "teacher": "Ana Lucia Tararthuch / Luiz Claudio Fernandes / Marcelo Picinin Bernuci",
+          "room": ""
+        },
+        {
+          "day": "6ª-feira",
+          "start": "07:30",
+          "end": "09:30",
+          "kind": "",
+          "teacher": "Ana Lucia Tararthuch / Luiz Claudio Fernandes / Marcelo Picinin Bernuci",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Ana Lucia Tararthuch",
+          "lattes": ""
+        },
+        {
+          "name": "Luiz Claudio Fernandes",
+          "lattes": "http://lattes.cnpq.br/4994339816158390"
+        },
+        {
+          "name": "Marcelo Picinin Bernuci",
+          "lattes": ""
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "BF146",
+      "name": "Neurobiologia Do Estresse",
+      "offer": "Bmed",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "5ª-feira",
+          "start": "07:30",
+          "end": "09:30",
+          "kind": "",
+          "teacher": "Bruno Jacson Martynhak / Katherinne Maria Spercoski / Marcelo Picinin Bernuci",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Bruno Jacson Martynhak",
+          "lattes": "http://lattes.cnpq.br/3909521399893828"
+        },
+        {
+          "name": "Katherinne Maria Spercoski",
+          "lattes": ""
+        },
+        {
+          "name": "Marcelo Picinin Bernuci",
+          "lattes": ""
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "BG080",
+      "name": "Análises Computacionais De Dados Biológicos",
+      "offer": "Bmed",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "5ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "T",
+          "teacher": "Ricardo Lehtonen Rodrigues de Souza",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Ricardo Lehtonen Rodrigues de Souza",
+          "lattes": "https://lattes.cnpq.br/0991827807598072"
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "BG086",
+      "name": "Genética De Populações Humanas",
+      "offer": "10",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "3ª-feira",
+          "start": "08:30",
+          "end": "12:30",
+          "kind": "T",
+          "teacher": "Leonardo Maldaner Amorim",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Leonardo Maldaner Amorim",
+          "lattes": "https://lattes.cnpq.br/4380961900429166"
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "BG088",
+      "name": "Citogenética Humana",
+      "offer": "Bmed",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "2ª-feira",
+          "start": "08:30",
+          "end": "11:30",
+          "kind": "T",
+          "teacher": "Daniela Fiori Gradia / Jaqueline Carvalho de Oliveira",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Daniela Fiori Gradia",
+          "lattes": ""
+        },
+        {
+          "name": "Jaqueline Carvalho de Oliveira",
+          "lattes": "http://lattes.cnpq.br/8730828720954911"
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "BG094",
+      "name": "Imunologia Tumoral",
+      "offer": "Bmed",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "4ª-feira",
+          "start": "07:30",
+          "end": "11:30",
+          "kind": "T",
+          "teacher": "Carolina Mathias / Patricia Savio de Araujo Souza",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Carolina Mathias",
+          "lattes": "http://lattes.cnpq.br/1802836786052288"
+        },
+        {
+          "name": "Patricia Savio de Araujo Souza",
+          "lattes": "http://lattes.cnpq.br/3220489021454901"
+        }
+      ]
+    },
+    {
+      "period": "7º e 8º período",
+      "code": "BMED019",
+      "name": "Trabalho De Conclusão De Curso",
+      "offer": "A",
+      "type": "Obrigatória",
+      "parts": [],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Camila Marcon",
+          "lattes": "http://lattes.cnpq.br/2439951126870898"
+        }
+      ]
+    },
+    {
+      "period": "7º e 8º período",
+      "code": "BMED020",
+      "name": "Estágio Supervisionado I",
+      "offer": "A",
+      "type": "Obrigatória",
+      "parts": [],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Aline Borsato Hauser",
+          "lattes": "http://lattes.cnpq.br/7834327258340015"
+        },
+        {
+          "name": "Djanira Aparecida Luz Veronez",
+          "lattes": "https://lattes.cnpq.br/9947917203115255"
+        },
+        {
+          "name": "Jaqueline Carvalho de Oliveira",
+          "lattes": "http://lattes.cnpq.br/8730828720954911"
+        }
+      ]
+    },
+    {
+      "period": "7º e 8º período",
+      "code": "BMED021",
+      "name": "Estágio Supervisionado II",
+      "offer": "A",
+      "type": "Obrigatória",
+      "parts": [],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Aline Borsato Hauser",
+          "lattes": "http://lattes.cnpq.br/7834327258340015"
+        },
+        {
+          "name": "Djanira Aparecida Luz Veronez",
+          "lattes": "https://lattes.cnpq.br/9947917203115255"
+        },
+        {
+          "name": "Jaqueline Carvalho de Oliveira",
+          "lattes": "http://lattes.cnpq.br/8730828720954911"
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "BMED022",
+      "name": "Estágio Supervisionado Em Coleta Biológica",
+      "offer": "A",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "2ª-feira",
+          "start": "07:30",
+          "end": "11:30",
+          "kind": "P",
+          "teacher": "Camila Marcon / Jaqueline Carvalho de Oliveira",
+          "room": ""
+        },
+        {
+          "day": "4ª-feira",
+          "start": "07:30",
+          "end": "11:30",
+          "kind": "P",
+          "teacher": "Camila Marcon / Jaqueline Carvalho de Oliveira",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Camila Marcon",
+          "lattes": "http://lattes.cnpq.br/2439951126870898"
+        },
+        {
+          "name": "Jaqueline Carvalho de Oliveira",
+          "lattes": "http://lattes.cnpq.br/8730828720954911"
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "BMED022",
+      "name": "Estágio Supervisionado Em Coleta Biológica",
+      "offer": "B",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "3ª-feira",
+          "start": "07:30",
+          "end": "11:30",
+          "kind": "P",
+          "teacher": "Camila Marcon / Jaqueline Carvalho de Oliveira",
+          "room": ""
+        },
+        {
+          "day": "5ª-feira",
+          "start": "07:30",
+          "end": "11:30",
+          "kind": "P",
+          "teacher": "Camila Marcon / Jaqueline Carvalho de Oliveira",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Camila Marcon",
+          "lattes": "http://lattes.cnpq.br/2439951126870898"
+        },
+        {
+          "name": "Jaqueline Carvalho de Oliveira",
+          "lattes": "http://lattes.cnpq.br/8730828720954911"
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "BMED022",
+      "name": "Estágio Supervisionado Em Coleta Biológica",
+      "offer": "C",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "2ª-feira",
+          "start": "13:30",
+          "end": "17:30",
+          "kind": "P",
+          "teacher": "Camila Marcon / Jaqueline Carvalho de Oliveira",
+          "room": ""
+        },
+        {
+          "day": "6ª-feira",
+          "start": "07:30",
+          "end": "11:30",
+          "kind": "P",
+          "teacher": "Camila Marcon / Jaqueline Carvalho de Oliveira",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Camila Marcon",
+          "lattes": "http://lattes.cnpq.br/2439951126870898"
+        },
+        {
+          "name": "Jaqueline Carvalho de Oliveira",
+          "lattes": "http://lattes.cnpq.br/8730828720954911"
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "BMED022",
+      "name": "Estágio Supervisionado Em Coleta Biológica",
+      "offer": "D",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "5ª-feira",
+          "start": "13:30",
+          "end": "17:30",
+          "kind": "P",
+          "teacher": "Camila Marcon / Jaqueline Carvalho de Oliveira",
+          "room": ""
+        },
+        {
+          "day": "6ª-feira",
+          "start": "13:30",
+          "end": "17:30",
+          "kind": "P",
+          "teacher": "Camila Marcon / Jaqueline Carvalho de Oliveira",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Camila Marcon",
+          "lattes": "http://lattes.cnpq.br/2439951126870898"
+        },
+        {
+          "name": "Jaqueline Carvalho de Oliveira",
+          "lattes": "http://lattes.cnpq.br/8730828720954911"
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "BMED022",
+      "name": "Estágio Supervisionado Em Coleta Biológica",
+      "offer": "E",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "5ª-feira",
+          "start": "07:30",
+          "end": "11:30",
+          "kind": "P",
+          "teacher": "Camila Marcon / Jaqueline Carvalho de Oliveira",
+          "room": ""
+        },
+        {
+          "day": "6ª-feira",
+          "start": "07:30",
+          "end": "11:30",
+          "kind": "P",
+          "teacher": "Camila Marcon / Jaqueline Carvalho de Oliveira",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Camila Marcon",
+          "lattes": "http://lattes.cnpq.br/2439951126870898"
+        },
+        {
+          "name": "Jaqueline Carvalho de Oliveira",
+          "lattes": "http://lattes.cnpq.br/8730828720954911"
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "BMED022",
+      "name": "Estágio Supervisionado Em Coleta Biológica",
+      "offer": "Bmed - F",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "2ª-feira",
+          "start": "13:30",
+          "end": "17:30",
+          "kind": "P",
+          "teacher": "Camila Marcon / Jaqueline Carvalho de Oliveira",
+          "room": ""
+        },
+        {
+          "day": "6ª-feira",
+          "start": "13:30",
+          "end": "17:30",
+          "kind": "P",
+          "teacher": "Camila Marcon / Jaqueline Carvalho de Oliveira",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Camila Marcon",
+          "lattes": "http://lattes.cnpq.br/2439951126870898"
+        },
+        {
+          "name": "Jaqueline Carvalho de Oliveira",
+          "lattes": "http://lattes.cnpq.br/8730828720954911"
+        }
+      ]
+    },
+    {
+      "period": "3º período",
+      "code": "BP213",
+      "name": "Microbiologia",
+      "offer": "A",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "4ª-feira",
+          "start": "15:30",
+          "end": "17:30",
+          "kind": "",
+          "teacher": "Camila Marcon",
+          "room": ""
+        },
+        {
+          "day": "5ª-feira",
+          "start": "15:30",
+          "end": "17:30",
+          "kind": "",
+          "teacher": "Camila Marcon",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Camila Marcon",
+          "lattes": "http://lattes.cnpq.br/2439951126870898"
+        }
+      ]
+    },
+    {
+      "period": "3º período",
+      "code": "BP213",
+      "name": "Microbiologia",
+      "offer": "B",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "4ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Camila Marcon",
+          "room": ""
+        },
+        {
+          "day": "5ª-feira",
+          "start": "15:30",
+          "end": "17:30",
+          "kind": "",
+          "teacher": "Camila Marcon",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Camila Marcon",
+          "lattes": "http://lattes.cnpq.br/2439951126870898"
+        }
+      ]
+    },
+    {
+      "period": "5º período",
+      "code": "BP214",
+      "name": "Parasitologia",
+      "offer": "A",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "3ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Marcelo Andreetta Corral / Teresa Cristina Cesar Ogliari",
+          "room": ""
+        },
+        {
+          "day": "6ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Marcelo Andreetta Corral / Teresa Cristina Cesar Ogliari",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Marcelo Andreetta Corral",
+          "lattes": "http://lattes.cnpq.br/2023128543145981"
+        },
+        {
+          "name": "Teresa Cristina Cesar Ogliari",
+          "lattes": "https://lattes.cnpq.br/9580302310309601"
+        }
+      ]
+    },
+    {
+      "period": "5º período",
+      "code": "BP214",
+      "name": "Parasitologia",
+      "offer": "C",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "3ª-feira",
+          "start": "09:30",
+          "end": "11:30",
+          "kind": "",
+          "teacher": "Marcelo Andreetta Corral / Teresa Cristina Cesar Ogliari",
+          "room": ""
+        },
+        {
+          "day": "6ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Marcelo Andreetta Corral / Teresa Cristina Cesar Ogliari",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Marcelo Andreetta Corral",
+          "lattes": "http://lattes.cnpq.br/2023128543145981"
+        },
+        {
+          "name": "Teresa Cristina Cesar Ogliari",
+          "lattes": "https://lattes.cnpq.br/9580302310309601"
+        }
+      ]
+    },
+    {
+      "period": "5º período",
+      "code": "BP216",
+      "name": "Patologia Molecular Humana",
+      "offer": "BC",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "2ª-feira",
+          "start": "15:30",
+          "end": "17:30",
+          "kind": "",
+          "teacher": "Karin Braun Prado",
+          "room": ""
+        },
+        {
+          "day": "6ª-feira",
+          "start": "09:30",
+          "end": "11:30",
+          "kind": "",
+          "teacher": "Karin Braun Prado",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Karin Braun Prado",
+          "lattes": ""
+        }
+      ]
+    },
+    {
+      "period": "3º período",
+      "code": "BP221",
+      "name": "Metodologia Do Ensino Em Saúde I",
+      "offer": "A",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "2ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Marcelo Andreetta Corral",
+          "room": ""
+        },
+        {
+          "day": "4ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Marcelo Andreetta Corral",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Marcelo Andreetta Corral",
+          "lattes": "http://lattes.cnpq.br/2023128543145981"
+        }
+      ]
+    },
+    {
+      "period": "3º período",
+      "code": "BP221",
+      "name": "Metodologia Do Ensino Em Saúde I",
+      "offer": "B",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "2ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Marcelo Andreetta Corral",
+          "room": ""
+        },
+        {
+          "day": "4ª-feira",
+          "start": "15:30",
+          "end": "17:30",
+          "kind": "",
+          "teacher": "Marcelo Andreetta Corral",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Marcelo Andreetta Corral",
+          "lattes": "http://lattes.cnpq.br/2023128543145981"
+        }
+      ]
+    },
+    {
+      "period": "1º período",
+      "code": "BP223",
+      "name": "Ações Extensionistas Em Saúde Humana",
+      "offer": "AC",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "2ª-feira",
+          "start": "15:30",
+          "end": "17:30",
+          "kind": "E",
+          "teacher": "Teresa Cristina Cesar Ogliari",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Teresa Cristina Cesar Ogliari",
+          "lattes": "https://lattes.cnpq.br/9580302310309601"
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "BP227",
+      "name": "Métodos Básicos Em Produção Viral",
+      "offer": "B",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "3ª-feira",
+          "start": "07:30",
+          "end": "10:30",
+          "kind": "P",
+          "teacher": "Lucy Ono",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Lucy Ono",
+          "lattes": "https://lattes.cnpq.br/1404498050223194"
+        }
+      ]
+    },
+    {
+      "period": "1º período",
+      "code": "BQ085",
+      "name": "Estrutura E Função De Biomoléculas",
+      "offer": "AC",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "2ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Diogo Ricardo Bazan Ducatti",
+          "room": ""
+        },
+        {
+          "day": "3ª-feira",
+          "start": "15:30",
+          "end": "17:30",
+          "kind": "",
+          "teacher": "Diogo Ricardo Bazan Ducatti",
+          "room": ""
+        },
+        {
+          "day": "5ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Diogo Ricardo Bazan Ducatti",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Diogo Ricardo Bazan Ducatti",
+          "lattes": "http://lattes.cnpq.br/2032923073311145"
+        }
+      ]
+    },
+    {
+      "period": "1º período",
+      "code": "BQ085",
+      "name": "Estrutura E Função De Biomoléculas",
+      "offer": "BC",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "2ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Diogo Ricardo Bazan Ducatti / Marcelo Müller dos Santos",
+          "room": ""
+        },
+        {
+          "day": "3ª-feira",
+          "start": "15:30",
+          "end": "17:30",
+          "kind": "",
+          "teacher": "Diogo Ricardo Bazan Ducatti / Marcelo Müller dos Santos",
+          "room": ""
+        },
+        {
+          "day": "5ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Diogo Ricardo Bazan Ducatti / Marcelo Müller dos Santos",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Diogo Ricardo Bazan Ducatti",
+          "lattes": "http://lattes.cnpq.br/2032923073311145"
+        },
+        {
+          "name": "Marcelo Müller dos Santos",
+          "lattes": ""
+        }
+      ]
+    },
+    {
+      "period": "3º período",
+      "code": "BQ087",
+      "name": "Biologia Molecular Para Biomedicina",
+      "offer": "AC",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "2ª-feira",
+          "start": "15:30",
+          "end": "17:30",
+          "kind": "",
+          "teacher": "Wanderson Duarte da Rocha",
+          "room": ""
+        },
+        {
+          "day": "6ª-feira",
+          "start": "13:30",
+          "end": "17:30",
+          "kind": "",
+          "teacher": "Wanderson Duarte da Rocha",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Wanderson Duarte da Rocha",
+          "lattes": "https://lattes.cnpq.br/3903059199543811"
+        }
+      ]
+    },
+    {
+      "period": "3º período",
+      "code": "BQ087",
+      "name": "Biologia Molecular Para Biomedicina",
+      "offer": "BC",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "2ª-feira",
+          "start": "15:30",
+          "end": "17:30",
+          "kind": "",
+          "teacher": "Leonardo Magalhães Cruz / Wanderson Duarte da Rocha",
+          "room": ""
+        },
+        {
+          "day": "6ª-feira",
+          "start": "13:30",
+          "end": "17:30",
+          "kind": "",
+          "teacher": "Leonardo Magalhães Cruz / Wanderson Duarte da Rocha",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Leonardo Magalhães Cruz",
+          "lattes": ""
+        },
+        {
+          "name": "Wanderson Duarte da Rocha",
+          "lattes": "https://lattes.cnpq.br/3903059199543811"
+        }
+      ]
+    },
+    {
+      "period": "1º período",
+      "code": "BQ089",
+      "name": "Representação E Análise De Dados E Fenômenos Nas Ciências Biológicas",
+      "offer": "AB",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "6ª-feira",
+          "start": "13:30",
+          "end": "17:30",
+          "kind": "",
+          "teacher": "David Alexander Mitchell",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "David Alexander Mitchell",
+          "lattes": "http://lattes.cnpq.br/9183875102082026"
+        }
+      ]
+    },
+    {
+      "period": "1º período",
+      "code": "BQ089",
+      "name": "Representação E Análise De Dados E Fenômenos Nas Ciências Biológicas",
+      "offer": "BC",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "6ª-feira",
+          "start": "13:30",
+          "end": "17:30",
+          "kind": "",
+          "teacher": "David Alexander Mitchell / Robson Carlos Alnoch",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "David Alexander Mitchell",
+          "lattes": "http://lattes.cnpq.br/9183875102082026"
+        },
+        {
+          "name": "Robson Carlos Alnoch",
+          "lattes": ""
+        }
+      ]
+    },
+    {
+      "period": "3º período",
+      "code": "BQ090",
+      "name": "Princípios De Biofísica",
+      "offer": "A",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "3ª-feira",
+          "start": "15:30",
+          "end": "18:30",
+          "kind": "",
+          "teacher": "Guilherme Lanzi Sassaki",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Guilherme Lanzi Sassaki",
+          "lattes": "http://lattes.cnpq.br/6433828746058651"
+        }
+      ]
+    },
+    {
+      "period": "3º período",
+      "code": "BQ090",
+      "name": "Princípios De Biofísica",
+      "offer": "B",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "3ª-feira",
+          "start": "15:30",
+          "end": "18:30",
+          "kind": "",
+          "teacher": "Emanuel Maltempi de Souza / Guilherme Lanzi Sassaki",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Emanuel Maltempi de Souza",
+          "lattes": ""
+        },
+        {
+          "name": "Guilherme Lanzi Sassaki",
+          "lattes": "http://lattes.cnpq.br/6433828746058651"
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "BT058",
+      "name": "Fisiopatologia E Farmacologia Da Dor",
+      "offer": "Bmed",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "3ª-feira",
+          "start": "15:30",
+          "end": "17:30",
+          "kind": "T",
+          "teacher": "Joice Maria da Cunha / Juliana Geremias Chichorro / Sergio Jose Macedo Junior",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Joice Maria da Cunha",
+          "lattes": "http://lattes.cnpq.br/4978491284256342"
+        },
+        {
+          "name": "Juliana Geremias Chichorro",
+          "lattes": "http://lattes.cnpq.br/6127629091185137"
+        },
+        {
+          "name": "Sergio Jose Macedo Junior",
+          "lattes": "http://lattes.cnpq.br/0860343919379534"
+        }
+      ]
+    },
+    {
+      "period": "5º período",
+      "code": "BT073",
+      "name": "Farmacologia Biomédica I",
+      "offer": "A",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "2ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "T",
+          "teacher": "Cristina Aparecida Jark Stern / Janaína Menezes Zanoveli / Maria Aparecida Barbato Frazão Vital / Maria Fernanda de Paula Werner",
+          "room": ""
+        },
+        {
+          "day": "5ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "T",
+          "teacher": "Cristina Aparecida Jark Stern / Janaína Menezes Zanoveli / Maria Aparecida Barbato Frazão Vital / Maria Fernanda de Paula Werner",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Cristina Aparecida Jark Stern",
+          "lattes": ""
+        },
+        {
+          "name": "Janaína Menezes Zanoveli",
+          "lattes": "http://lattes.cnpq.br/2879707811631626"
+        },
+        {
+          "name": "Maria Aparecida Barbato Frazão Vital",
+          "lattes": ""
+        },
+        {
+          "name": "Maria Fernanda de Paula Werner",
+          "lattes": "http://lattes.cnpq.br/9053828782958389"
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "BT090",
+      "name": "Neurobiologia E Farmacologia Da Ansiedade",
+      "offer": "Bmed",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "4ª-feira",
+          "start": "08:30",
+          "end": "10:30",
+          "kind": "T",
+          "teacher": "Anna Maria Siebel / Janaína Menezes Zanoveli / Quelen Iane Garlet",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Anna Maria Siebel",
+          "lattes": ""
+        },
+        {
+          "name": "Janaína Menezes Zanoveli",
+          "lattes": "http://lattes.cnpq.br/2879707811631626"
+        },
+        {
+          "name": "Quelen Iane Garlet",
+          "lattes": "http://lattes.cnpq.br/7400658310121110"
+        }
+      ]
+    },
+    {
+      "period": "3º período",
+      "code": "BZ079",
+      "name": "Zoologia Urbana E Forense",
+      "offer": "A",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "3ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Fernando de Camargo Passos / Mario Antonio Navarro da Silva",
+          "room": ""
+        },
+        {
+          "day": "5ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Fernando de Camargo Passos / Mario Antonio Navarro da Silva",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Fernando de Camargo Passos",
+          "lattes": ""
+        },
+        {
+          "name": "Mario Antonio Navarro da Silva",
+          "lattes": "https://lattes.cnpq.br/3908941853662615"
+        }
+      ]
+    },
+    {
+      "period": "5º período",
+      "code": "CI1169",
+      "name": "Bioinformática",
+      "offer": "A",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "3ª-feira",
+          "start": "15:30",
+          "end": "17:30",
+          "kind": "",
+          "teacher": "Eduardo Jaques Spinosa",
+          "room": ""
+        },
+        {
+          "day": "5ª-feira",
+          "start": "15:30",
+          "end": "17:30",
+          "kind": "",
+          "teacher": "Eduardo Jaques Spinosa",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Eduardo Jaques Spinosa",
+          "lattes": "http://lattes.cnpq.br/6610926478721564"
+        }
+      ]
+    },
+    {
+      "period": "1º período",
+      "code": "CQ317",
+      "name": "Química Geral",
+      "offer": "AC",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "3ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "T",
+          "teacher": "Harley Paiva Martins-Filho",
+          "room": ""
+        },
+        {
+          "day": "5ª-feira",
+          "start": "15:30",
+          "end": "17:30",
+          "kind": "T",
+          "teacher": "Harley Paiva Martins-Filho",
+          "room": ""
+        }
+      ],
+      "obs": "Situação na planilha: Para alocação.",
+      "teachers": [
+        {
+          "name": "Harley Paiva Martins-Filho",
+          "lattes": ""
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "LIB038",
+      "name": "Comunicação Em Língua Brasileira De Sinais-Libras: Fundamentos Da Educação Bilíngue Para Surdos",
+      "offer": "Bmed",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "3ª-feira",
+          "start": "07:30",
+          "end": "11:30",
+          "kind": "",
+          "teacher": "Ariana Sanfelice Martins",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Ariana Sanfelice Martins",
+          "lattes": ""
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "MAC038",
+      "name": "Bacteriologia Clínica",
+      "offer": "Bmed - A",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "3ª-feira",
+          "start": "11:30",
+          "end": "12:30",
+          "kind": "",
+          "teacher": "Wesley Mauricio de Souza",
+          "room": ""
+        },
+        {
+          "day": "4ª-feira",
+          "start": "07:30",
+          "end": "10:30",
+          "kind": "",
+          "teacher": "Wesley Mauricio de Souza",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Wesley Mauricio de Souza",
+          "lattes": "http://lattes.cnpq.br/4550015768205145"
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "MAC038",
+      "name": "Bacteriologia Clínica",
+      "offer": "Bmed- B",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "3ª-feira",
+          "start": "11:30",
+          "end": "12:30",
+          "kind": "",
+          "teacher": "Wesley Mauricio de Souza",
+          "room": ""
+        },
+        {
+          "day": "5ª-feira",
+          "start": "08:30",
+          "end": "11:30",
+          "kind": "",
+          "teacher": "Wesley Mauricio de Souza",
+          "room": ""
+        }
+      ],
+      "obs": "Identificação da turma conforme a planilha; conferir com a Coordenação.",
+      "teachers": [
+        {
+          "name": "Wesley Mauricio de Souza",
+          "lattes": "http://lattes.cnpq.br/4550015768205145"
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "MAC038",
+      "name": "Bacteriologia Clínica",
+      "offer": "Bmed -B",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "3ª-feira",
+          "start": "11:30",
+          "end": "12:30",
+          "kind": "",
+          "teacher": "Wesley Mauricio de Souza",
+          "room": ""
+        },
+        {
+          "day": "5ª-feira",
+          "start": "13:30",
+          "end": "16:30",
+          "kind": "",
+          "teacher": "Wesley Mauricio de Souza",
+          "room": ""
+        }
+      ],
+      "obs": "Identificação da turma conforme a planilha; conferir com a Coordenação.",
+      "teachers": [
+        {
+          "name": "Wesley Mauricio de Souza",
+          "lattes": "http://lattes.cnpq.br/4550015768205145"
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "MAC038",
+      "name": "Bacteriologia Clínica",
+      "offer": "Bmed -D",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "3ª-feira",
+          "start": "11:30",
+          "end": "12:30",
+          "kind": "",
+          "teacher": "Wesley Mauricio de Souza",
+          "room": ""
+        },
+        {
+          "day": "6ª-feira",
+          "start": "13:30",
+          "end": "16:30",
+          "kind": "",
+          "teacher": "Wesley Mauricio de Souza",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Wesley Mauricio de Souza",
+          "lattes": "http://lattes.cnpq.br/4550015768205145"
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "MAC041",
+      "name": "Controle E Gestão Da Qualidade Em Laboratórios De Análises Clínicas",
+      "offer": "Bmed",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "4ª-feira",
+          "start": "13:30",
+          "end": "16:30",
+          "kind": "",
+          "teacher": "Giselle Martins Goncalves",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Giselle Martins Goncalves",
+          "lattes": "https://lattes.cnpq.br/9777639107461667"
+        }
+      ]
+    },
+    {
+      "period": "5º período",
+      "code": "MAC042",
+      "name": "Bioquímica Biomédica",
+      "offer": "C",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "3ª-feira",
+          "start": "07:30",
+          "end": "09:30",
+          "kind": "",
+          "teacher": "Fabiane Gomes de Moraes Rego / Marcel Henrique Marcondes Sari",
+          "room": ""
+        },
+        {
+          "day": "4ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Fabiane Gomes de Moraes Rego / Marcel Henrique Marcondes Sari",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Fabiane Gomes de Moraes Rego",
+          "lattes": "https://lattes.cnpq.br/2041345461058971"
+        },
+        {
+          "name": "Marcel Henrique Marcondes Sari",
+          "lattes": ""
+        }
+      ]
+    },
+    {
+      "period": "5º período",
+      "code": "MAC042",
+      "name": "Bioquímica Biomédica",
+      "offer": "BMED -D",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "3ª-feira",
+          "start": "09:30",
+          "end": "11:30",
+          "kind": "",
+          "teacher": "Fabiane Gomes de Moraes Rego / Marcel Henrique Marcondes Sari",
+          "room": ""
+        },
+        {
+          "day": "4ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Fabiane Gomes de Moraes Rego / Marcel Henrique Marcondes Sari",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Fabiane Gomes de Moraes Rego",
+          "lattes": "https://lattes.cnpq.br/2041345461058971"
+        },
+        {
+          "name": "Marcel Henrique Marcondes Sari",
+          "lattes": ""
+        }
+      ]
+    },
+    {
+      "period": "5º período",
+      "code": "MAC042",
+      "name": "Bioquímica Biomédica",
+      "offer": "AC",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "4ª-feira",
+          "start": "07:30",
+          "end": "09:30",
+          "kind": "",
+          "teacher": "Fabiane Gomes de Moraes Rego / Marcel Henrique Marcondes Sari",
+          "room": ""
+        },
+        {
+          "day": "4ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Fabiane Gomes de Moraes Rego / Marcel Henrique Marcondes Sari",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Fabiane Gomes de Moraes Rego",
+          "lattes": "https://lattes.cnpq.br/2041345461058971"
+        },
+        {
+          "name": "Marcel Henrique Marcondes Sari",
+          "lattes": ""
+        }
+      ]
+    },
+    {
+      "period": "5º período",
+      "code": "MAC042",
+      "name": "Bioquímica Biomédica",
+      "offer": "BC",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "4ª-feira",
+          "start": "09:30",
+          "end": "11:30",
+          "kind": "",
+          "teacher": "Fabiane Gomes de Moraes Rego / Marcel Henrique Marcondes Sari",
+          "room": ""
+        },
+        {
+          "day": "4ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Fabiane Gomes de Moraes Rego / Marcel Henrique Marcondes Sari",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Fabiane Gomes de Moraes Rego",
+          "lattes": "https://lattes.cnpq.br/2041345461058971"
+        },
+        {
+          "name": "Marcel Henrique Marcondes Sari",
+          "lattes": ""
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "MAC046",
+      "name": "Imunologia Clínica",
+      "offer": "BMED-A",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "2ª-feira",
+          "start": "14:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Glaucio Valdameri / Vivian Rotuno Moure Valdameri",
+          "room": ""
+        },
+        {
+          "day": "3ª-feira",
+          "start": "08:30",
+          "end": "12:30",
+          "kind": "",
+          "teacher": "Glaucio Valdameri / Vivian Rotuno Moure Valdameri",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Glaucio Valdameri",
+          "lattes": "http://lattes.cnpq.br/9897630183923653"
+        },
+        {
+          "name": "Vivian Rotuno Moure Valdameri",
+          "lattes": "http://lattes.cnpq.br/0822340548968412"
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "MAC046",
+      "name": "Imunologia Clínica",
+      "offer": "BEMD-B",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "2ª-feira",
+          "start": "14:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Glaucio Valdameri",
+          "room": ""
+        },
+        {
+          "day": "4ª-feira",
+          "start": "08:30",
+          "end": "12:30",
+          "kind": "",
+          "teacher": "Glaucio Valdameri",
+          "room": ""
+        }
+      ],
+      "obs": "Identificação da turma conforme a planilha.",
+      "teachers": [
+        {
+          "name": "Glaucio Valdameri",
+          "lattes": "http://lattes.cnpq.br/9897630183923653"
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "MAC046",
+      "name": "Imunologia Clínica",
+      "offer": "BMED -C",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "2ª-feira",
+          "start": "14:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Glaucio Valdameri / Vivian Rotuno Moure Valdameri",
+          "room": ""
+        },
+        {
+          "day": "5ª-feira",
+          "start": "08:30",
+          "end": "12:30",
+          "kind": "",
+          "teacher": "Glaucio Valdameri / Vivian Rotuno Moure Valdameri",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Glaucio Valdameri",
+          "lattes": "http://lattes.cnpq.br/9897630183923653"
+        },
+        {
+          "name": "Vivian Rotuno Moure Valdameri",
+          "lattes": "http://lattes.cnpq.br/0822340548968412"
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "MAC047",
+      "name": "Urinálise",
+      "offer": "Bmed",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "3ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "",
+          "teacher": "Giselle Martins Goncalves",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Giselle Martins Goncalves",
+          "lattes": "https://lattes.cnpq.br/9777639107461667"
+        }
+      ]
+    },
+    {
+      "period": "Optativas",
+      "code": "MAC047",
+      "name": "Urinálise",
+      "offer": "Bmed -B",
+      "type": "Optativa",
+      "parts": [
+        {
+          "day": "3ª-feira",
+          "start": "15:30",
+          "end": "17:30",
+          "kind": "",
+          "teacher": "Giselle Martins Goncalves",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Giselle Martins Goncalves",
+          "lattes": "https://lattes.cnpq.br/9777639107461667"
+        }
+      ]
+    },
+    {
+      "period": "5º período",
+      "code": "MS131",
+      "name": "Epidemiologia Para Biomedicina",
+      "offer": "A",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "4ª-feira",
+          "start": "15:30",
+          "end": "18:30",
+          "kind": "T",
+          "teacher": "Bianca de Oliveira Cata Preta",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Bianca de Oliveira Cata Preta",
+          "lattes": "https://lattes.cnpq.br/7032959537075440"
+        }
+      ]
+    }
+  ],
+  "days": [
+    "2ª-feira",
+    "3ª-feira",
+    "4ª-feira",
+    "5ª-feira",
+    "6ª-feira"
+  ],
+  "title": "BIOMEDICINA 2027-1",
+  "version": "2027-1 · atualização 22/12/2026"
+}
