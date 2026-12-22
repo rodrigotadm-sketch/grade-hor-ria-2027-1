@@ -11,8 +11,32 @@
         {
           "day": "5ª-feira",
           "start": "07:30",
+          "end": "09:30",
+          "kind": "T",
+          "teacher": "Djanira Aparecida Luz Veronez",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Djanira Aparecida Luz Veronez",
+          "lattes": "https://lattes.cnpq.br/9947917203115255"
+        }
+      ]
+    },
+   {
+      "period": "3º período",
+      "code": "BA072",
+      "name": "Neuroanatomia E Anatomia Seccional",
+      "offer": "A",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "5ª-feira",
+          "start": "09:30",
           "end": "11:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Djanira Aparecida Luz Veronez",
           "room": ""
         }
@@ -35,8 +59,32 @@
         {
           "day": "5ª-feira",
           "start": "07:30",
+          "end": "09:30",
+          "kind": "T",
+          "teacher": "Djanira Aparecida Luz Veronez",
+          "room": ""
+        }
+      ],
+      "obs": "",
+      "teachers": [
+        {
+          "name": "Djanira Aparecida Luz Veronez",
+          "lattes": "https://lattes.cnpq.br/9947917203115255"
+        }
+      ]
+    },
+    {
+      "period": "3º período",
+      "code": "BA072",
+      "name": "Neuroanatomia E Anatomia Seccional",
+      "offer": "B",
+      "type": "Obrigatória",
+      "parts": [
+        {
+          "day": "5ª-feira",
+          "start": "09:30",
           "end": "11:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Djanira Aparecida Luz Veronez",
           "room": ""
         }
@@ -138,7 +186,7 @@
           "day": "2ª-feira",
           "start": "07:30",
           "end": "09:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Ana Lucia Tararthuch / Luiz Claudio Fernandes / Marcelo Picinin Bernuci",
           "room": ""
         },
@@ -146,7 +194,7 @@
           "day": "6ª-feira",
           "start": "07:30",
           "end": "09:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Ana Lucia Tararthuch / Luiz Claudio Fernandes / Marcelo Picinin Bernuci",
           "room": ""
         }
@@ -178,7 +226,7 @@
           "day": "5ª-feira",
           "start": "07:30",
           "end": "09:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Bruno Jacson Martynhak / Katherinne Maria Spercoski / Marcelo Picinin Bernuci",
           "room": ""
         }
@@ -591,7 +639,7 @@
           "day": "4ª-feira",
           "start": "15:30",
           "end": "17:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Camila Marcon",
           "room": ""
         },
@@ -599,7 +647,7 @@
           "day": "5ª-feira",
           "start": "15:30",
           "end": "17:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Camila Marcon",
           "room": ""
         }
@@ -623,7 +671,7 @@
           "day": "4ª-feira",
           "start": "13:30",
           "end": "15:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Camila Marcon",
           "room": ""
         },
@@ -631,7 +679,7 @@
           "day": "5ª-feira",
           "start": "15:30",
           "end": "17:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Camila Marcon",
           "room": ""
         }
@@ -655,7 +703,7 @@
           "day": "3ª-feira",
           "start": "13:30",
           "end": "15:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Marcelo Andreetta Corral / Teresa Cristina Cesar Ogliari",
           "room": ""
         },
@@ -663,7 +711,7 @@
           "day": "6ª-feira",
           "start": "13:30",
           "end": "15:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Marcelo Andreetta Corral / Teresa Cristina Cesar Ogliari",
           "room": ""
         }
@@ -691,7 +739,7 @@
           "day": "3ª-feira",
           "start": "09:30",
           "end": "11:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Marcelo Andreetta Corral / Teresa Cristina Cesar Ogliari",
           "room": ""
         },
@@ -699,7 +747,7 @@
           "day": "6ª-feira",
           "start": "13:30",
           "end": "15:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Marcelo Andreetta Corral / Teresa Cristina Cesar Ogliari",
           "room": ""
         }
@@ -727,7 +775,7 @@
           "day": "2ª-feira",
           "start": "15:30",
           "end": "17:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Karin Braun Prado",
           "room": ""
         },
@@ -735,7 +783,7 @@
           "day": "6ª-feira",
           "start": "09:30",
           "end": "11:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Karin Braun Prado",
           "room": ""
         }
@@ -759,7 +807,7 @@
           "day": "2ª-feira",
           "start": "13:30",
           "end": "15:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Marcelo Andreetta Corral",
           "room": ""
         },
@@ -767,7 +815,7 @@
           "day": "4ª-feira",
           "start": "13:30",
           "end": "15:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Marcelo Andreetta Corral",
           "room": ""
         }
@@ -791,7 +839,7 @@
           "day": "2ª-feira",
           "start": "13:30",
           "end": "15:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Marcelo Andreetta Corral",
           "room": ""
         },
@@ -799,7 +847,7 @@
           "day": "4ª-feira",
           "start": "15:30",
           "end": "17:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Marcelo Andreetta Corral",
           "room": ""
         }
@@ -871,7 +919,7 @@
           "day": "2ª-feira",
           "start": "13:30",
           "end": "15:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Diogo Ricardo Bazan Ducatti",
           "room": ""
         },
@@ -879,7 +927,7 @@
           "day": "3ª-feira",
           "start": "15:30",
           "end": "17:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Diogo Ricardo Bazan Ducatti",
           "room": ""
         },
@@ -887,7 +935,7 @@
           "day": "5ª-feira",
           "start": "13:30",
           "end": "15:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Diogo Ricardo Bazan Ducatti",
           "room": ""
         }
@@ -911,7 +959,7 @@
           "day": "2ª-feira",
           "start": "13:30",
           "end": "15:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Diogo Ricardo Bazan Ducatti / Marcelo Müller dos Santos",
           "room": ""
         },
@@ -919,7 +967,7 @@
           "day": "3ª-feira",
           "start": "15:30",
           "end": "17:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Diogo Ricardo Bazan Ducatti / Marcelo Müller dos Santos",
           "room": ""
         },
@@ -927,7 +975,7 @@
           "day": "5ª-feira",
           "start": "13:30",
           "end": "15:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Diogo Ricardo Bazan Ducatti / Marcelo Müller dos Santos",
           "room": ""
         }
@@ -955,15 +1003,23 @@
           "day": "2ª-feira",
           "start": "15:30",
           "end": "17:30",
-          "kind": "",
+          "kind": "T",
+          "teacher": "Wanderson Duarte da Rocha",
+          "room": ""
+        },
+       {
+          "day": "6ª-feira",
+          "start": "13:30",
+          "end": "15:30",
+          "kind": "T",
           "teacher": "Wanderson Duarte da Rocha",
           "room": ""
         },
         {
           "day": "6ª-feira",
-          "start": "13:30",
+          "start": "15:30",
           "end": "17:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Wanderson Duarte da Rocha",
           "room": ""
         }
@@ -994,8 +1050,16 @@
         {
           "day": "6ª-feira",
           "start": "13:30",
+          "end": "15:30",
+          "kind": "T",
+          "teacher": "Leonardo Magalhães Cruz / Wanderson Duarte da Rocha",
+          "room": ""
+        },
+        {
+          "day": "6ª-feira",
+          "start": "13:30",
           "end": "17:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Leonardo Magalhães Cruz / Wanderson Duarte da Rocha",
           "room": ""
         }
@@ -1022,8 +1086,16 @@
         {
           "day": "6ª-feira",
           "start": "13:30",
+          "end": "15:30",
+          "kind": "T",
+          "teacher": "David Alexander Mitchell",
+          "room": ""
+        },
+     {
+          "day": "6ª-feira",
+          "start": "15:30",
           "end": "17:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "David Alexander Mitchell",
           "room": ""
         }
@@ -1046,8 +1118,16 @@
         {
           "day": "6ª-feira",
           "start": "13:30",
+          "end": "15:30",
+          "kind": "T",
+          "teacher": "David Alexander Mitchell / Robson Carlos Alnoch",
+          "room": ""
+        },
+     {
+          "day": "6ª-feira",
+          "start": "15:30",
           "end": "17:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "David Alexander Mitchell / Robson Carlos Alnoch",
           "room": ""
         }
@@ -1074,8 +1154,16 @@
         {
           "day": "3ª-feira",
           "start": "15:30",
+          "end": "17:30",
+          "kind": "T",
+          "teacher": "Guilherme Lanzi Sassaki",
+          "room": ""
+        },
+      {
+          "day": "3ª-feira",
+          "start": "17:30",
           "end": "18:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Guilherme Lanzi Sassaki",
           "room": ""
         }
@@ -1098,8 +1186,16 @@
         {
           "day": "3ª-feira",
           "start": "15:30",
+          "end": "17:30",
+          "kind": "T",
+          "teacher": "Emanuel Maltempi de Souza / Guilherme Lanzi Sassaki",
+          "room": ""
+        },
+       {
+          "day": "3ª-feira",
+          "start": "17:30",
           "end": "18:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Emanuel Maltempi de Souza / Guilherme Lanzi Sassaki",
           "room": ""
         }
@@ -1235,7 +1331,7 @@
           "day": "3ª-feira",
           "start": "13:30",
           "end": "15:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Fernando de Camargo Passos / Mario Antonio Navarro da Silva",
           "room": ""
         },
@@ -1243,7 +1339,7 @@
           "day": "5ª-feira",
           "start": "13:30",
           "end": "15:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Fernando de Camargo Passos / Mario Antonio Navarro da Silva",
           "room": ""
         }
@@ -1271,7 +1367,7 @@
           "day": "3ª-feira",
           "start": "15:30",
           "end": "17:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Eduardo Jaques Spinosa",
           "room": ""
         },
@@ -1279,7 +1375,7 @@
           "day": "5ª-feira",
           "start": "15:30",
           "end": "17:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Eduardo Jaques Spinosa",
           "room": ""
         }
@@ -1334,8 +1430,16 @@
         {
           "day": "3ª-feira",
           "start": "07:30",
+          "end": "09:30",
+          "kind": "T",
+          "teacher": "Ariana Sanfelice Martins",
+          "room": ""
+        },
+      {
+          "day": "3ª-feira",
+          "start": "09:30",
           "end": "11:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Ariana Sanfelice Martins",
           "room": ""
         }
@@ -1359,7 +1463,7 @@
           "day": "3ª-feira",
           "start": "11:30",
           "end": "12:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Wesley Mauricio de Souza",
           "room": ""
         },
@@ -1367,7 +1471,7 @@
           "day": "4ª-feira",
           "start": "07:30",
           "end": "10:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Wesley Mauricio de Souza",
           "room": ""
         }
@@ -1391,7 +1495,7 @@
           "day": "3ª-feira",
           "start": "11:30",
           "end": "12:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Wesley Mauricio de Souza",
           "room": ""
         },
@@ -1399,7 +1503,7 @@
           "day": "5ª-feira",
           "start": "08:30",
           "end": "11:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Wesley Mauricio de Souza",
           "room": ""
         }
@@ -1423,7 +1527,7 @@
           "day": "3ª-feira",
           "start": "11:30",
           "end": "12:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Wesley Mauricio de Souza",
           "room": ""
         },
@@ -1431,7 +1535,7 @@
           "day": "5ª-feira",
           "start": "13:30",
           "end": "16:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Wesley Mauricio de Souza",
           "room": ""
         }
@@ -1455,7 +1559,7 @@
           "day": "3ª-feira",
           "start": "11:30",
           "end": "12:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Wesley Mauricio de Souza",
           "room": ""
         },
@@ -1463,7 +1567,7 @@
           "day": "6ª-feira",
           "start": "13:30",
           "end": "16:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Wesley Mauricio de Souza",
           "room": ""
         }
@@ -1486,8 +1590,16 @@
         {
           "day": "4ª-feira",
           "start": "13:30",
+          "end": "15:30",
+          "kind": "T",
+          "teacher": "Giselle Martins Goncalves",
+          "room": ""
+        },
+      {
+          "day": "4ª-feira",
+          "start": "15:30",
           "end": "16:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Giselle Martins Goncalves",
           "room": ""
         }
@@ -1511,7 +1623,7 @@
           "day": "3ª-feira",
           "start": "07:30",
           "end": "09:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Fabiane Gomes de Moraes Rego / Marcel Henrique Marcondes Sari",
           "room": ""
         },
@@ -1519,7 +1631,7 @@
           "day": "4ª-feira",
           "start": "13:30",
           "end": "15:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Fabiane Gomes de Moraes Rego / Marcel Henrique Marcondes Sari",
           "room": ""
         }
@@ -1547,7 +1659,7 @@
           "day": "3ª-feira",
           "start": "09:30",
           "end": "11:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Fabiane Gomes de Moraes Rego / Marcel Henrique Marcondes Sari",
           "room": ""
         },
@@ -1555,7 +1667,7 @@
           "day": "4ª-feira",
           "start": "13:30",
           "end": "15:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Fabiane Gomes de Moraes Rego / Marcel Henrique Marcondes Sari",
           "room": ""
         }
@@ -1583,7 +1695,7 @@
           "day": "4ª-feira",
           "start": "07:30",
           "end": "09:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Fabiane Gomes de Moraes Rego / Marcel Henrique Marcondes Sari",
           "room": ""
         },
@@ -1591,7 +1703,7 @@
           "day": "4ª-feira",
           "start": "13:30",
           "end": "15:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Fabiane Gomes de Moraes Rego / Marcel Henrique Marcondes Sari",
           "room": ""
         }
@@ -1619,7 +1731,7 @@
           "day": "4ª-feira",
           "start": "09:30",
           "end": "11:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Fabiane Gomes de Moraes Rego / Marcel Henrique Marcondes Sari",
           "room": ""
         },
@@ -1627,7 +1739,7 @@
           "day": "4ª-feira",
           "start": "13:30",
           "end": "15:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Fabiane Gomes de Moraes Rego / Marcel Henrique Marcondes Sari",
           "room": ""
         }
@@ -1655,7 +1767,7 @@
           "day": "2ª-feira",
           "start": "14:30",
           "end": "15:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Glaucio Valdameri / Vivian Rotuno Moure Valdameri",
           "room": ""
         },
@@ -1663,7 +1775,7 @@
           "day": "3ª-feira",
           "start": "08:30",
           "end": "12:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Glaucio Valdameri / Vivian Rotuno Moure Valdameri",
           "room": ""
         }
@@ -1691,7 +1803,7 @@
           "day": "2ª-feira",
           "start": "14:30",
           "end": "15:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Glaucio Valdameri",
           "room": ""
         },
@@ -1699,7 +1811,7 @@
           "day": "4ª-feira",
           "start": "08:30",
           "end": "12:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Glaucio Valdameri",
           "room": ""
         }
@@ -1723,7 +1835,7 @@
           "day": "2ª-feira",
           "start": "14:30",
           "end": "15:30",
-          "kind": "",
+          "kind": "T",
           "teacher": "Glaucio Valdameri / Vivian Rotuno Moure Valdameri",
           "room": ""
         },
@@ -1731,7 +1843,7 @@
           "day": "5ª-feira",
           "start": "08:30",
           "end": "12:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Glaucio Valdameri / Vivian Rotuno Moure Valdameri",
           "room": ""
         }
@@ -1758,8 +1870,16 @@
         {
           "day": "3ª-feira",
           "start": "13:30",
+          "end": "14:30",
+          "kind": "T",
+          "teacher": "Giselle Martins Goncalves",
+          "room": ""
+        },
+      {
+          "day": "3ª-feira",
+          "start": "14:30",
           "end": "15:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Giselle Martins Goncalves",
           "room": ""
         }
@@ -1782,8 +1902,16 @@
         {
           "day": "3ª-feira",
           "start": "15:30",
+          "end": "16:30",
+          "kind": "T",
+          "teacher": "Giselle Martins Goncalves",
+          "room": ""
+        },
+      {
+          "day": "3ª-feira",
+          "start": "16:30",
           "end": "17:30",
-          "kind": "",
+          "kind": "P",
           "teacher": "Giselle Martins Goncalves",
           "room": ""
         }
