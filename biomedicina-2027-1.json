@@ -58,14 +58,6 @@
       "parts": [
         {
           "day": "4ª-feira",
-          "start": "10:30",
-          "end": "12:30",
-          "kind": "",
-          "teacher": "Fernanda Fogagnoli Simas / Katya Naliwaiko / Mariliza Cristine Vieira da Costa",
-          "room": ""
-        },
-        {
-          "day": "4ª-feira",
           "start": "13:30",
           "end": "15:30",
           "kind": "",
@@ -1819,5 +1811,5 @@
     "6ª-feira"
   ],
   "title": "BIOMEDICINA 2027-1",
-  "version": "2027-1 · atualização 22/12/2026"
+  "version": "2027-1 · revisão de horários 22/12/2026"
 }
